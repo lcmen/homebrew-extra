@@ -1,24 +1,7 @@
 {
   "aliases": [],
   "autobump": true,
-  "bottle": {
-    "stable": {
-      "files": {
-        "arm64_sequoia": {
-          "cellar": "/opt/homebrew/Cellar",
-          "sha256": "5456a4716f651bdf3ae8ed259dd65d753e5458a03f88eb870e9a2bfedf0436a9",
-          "url": "https://github.com/lcmen/homebrew-extra/releases/download/libvips-lite-8.18.8/libvips-lite-8.18.8.arm64_sequoia.bottle.1.tar.gz"
-        },
-        "sequoia": {
-          "cellar": "/usr/local/Cellar",
-          "sha256": "65e140795df3e17665b21534929a0bdfe337fc98d5f832db2827d5d4ba09eb21",
-          "url": "https://github.com/lcmen/homebrew-extra/releases/download/libvips-lite-8.18.8/libvips-lite-8.18.8.sequoia.bottle.1.tar.gz"
-        }
-      },
-      "rebuild": 1,
-      "root_url": "https://github.com/lcmen/homebrew-extra/releases/download/libvips-lite-8.18.8"
-    }
-  },
+  "bottle": {},
   "build_dependencies": [
     "gettext",
     "meson",
@@ -82,22 +65,22 @@
   "requirements": [],
   "revision": 0,
   "ruby_source_checksum": {
-    "sha256": "5ad6cf0049dc9f4b98c9f04fab9a1107505570ecd4a325b688fb6cb9fec59ff7"
+    "sha256": "6f19edee55b411a436ebae0faf27590c71858beaedc08664623356e2b25994b3"
   },
   "ruby_source_path": "Formula/libvips-lite.rb",
   "service": null,
   "skip_livecheck": false,
   "tap": "lcmen/extra",
-  "tap_git_head": "6b81b8a4672033a3fe64b3f566ef251f821ffd08",
+  "tap_git_head": "9876b072cbfcc268cab6e0d16288a4a9dbc30868",
   "test_dependencies": [
     "pkgconf"
   ],
   "urls": {
     "stable": {
-      "checksum": "7871fc98498d90879d866b7de46cb52209dc859de7662dd6f596e7b0ff95014b",
+      "checksum": "a2eb91459bd12bbe25c5a76e186efb410f56291bec4b8939a40f80228c153464",
       "revision": null,
       "tag": null,
-      "url": "https://github.com/libvips/libvips/releases/download/v8.18.8/vips-8.18.8.tar.xz",
+      "url": "https://github.com/libvips/libvips/releases/download/v8.19.0/vips-8.19.0.tar.xz",
       "using": null
     }
   },
@@ -142,8 +125,8 @@
   "version_scheme": 0,
   "versioned_formulae": [],
   "versions": {
-    "bottle": true,
+    "bottle": false,
     "head": null,
-    "stable": "8.18.8"
+    "stable": "8.19.0"
   }
 }
