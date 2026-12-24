@@ -3,21 +3,21 @@ class GoPty < Formula
   homepage "https://github.com/lcmen/go-pty"
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/lcmen/go-pty/releases/download/v0.3.2/go-pty-darwin-arm64"
-      sha256 "d231885fca89256edb4f625c1305ac9e122775b394a1fdd21bb50bcc81f7e4c7"
+      url "https://github.com/lcmen/go-pty/releases/download/v0.3.3/go-pty-darwin-arm64"
+      sha256 "60000fcd5384cd21b21cde75ff00924750c4602b61e0c7147b8d4737df56c84b"
     else
-      url "https://github.com/lcmen/go-pty/releases/download/v0.3.2/go-pty-darwin-amd64"
-      sha256 "98ba9b6bf24a33c7d253072db1c62970a7e29ad79a91b12d2409bb527d914950"
+      url "https://github.com/lcmen/go-pty/releases/download/v0.3.3/go-pty-darwin-amd64"
+      sha256 "9ccaf42b45e7fdb15017f93c58e352222c953730d3073dc78244c7008ba8d5ff"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/lcmen/go-pty/releases/download/v0.3.2/go-pty-linux-arm64"
-      sha256 "186648fb205992c681c5dc00843a4c36492a08863e5c62fd7dad66628fdbd22c"
+      url "https://github.com/lcmen/go-pty/releases/download/v0.3.3/go-pty-linux-arm64"
+      sha256 "97397493a071dd1fbea0fb2bddd2df1b493954474c0165c8e31305fe4ed0a1ee"
     else
-      url "https://github.com/lcmen/go-pty/releases/download/v0.3.2/go-pty-linux-amd64"
-      sha256 "34ba1b965c970cefd1ae0b80f7ff1c74d9b4157b473a833db07562c4a3238a72"
+      url "https://github.com/lcmen/go-pty/releases/download/v0.3.3/go-pty-linux-amd64"
+      sha256 "1a270253e68308340c658ba99a00d5e85db25ec45bf0b7c104368e89788530ed"
     end
   end
 
